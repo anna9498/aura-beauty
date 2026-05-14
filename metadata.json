@@ -1,0 +1,8 @@
+{
+  "name": "Aura Beauty",
+  "description": "A premium beauty and cosmetics application featuring ritual skincare, AR try-on, and a curated shopping experience.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}

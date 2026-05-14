@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #7b5455;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #d4a5a5;
+  --color-on-primary-container: #5d3a3b;
+  
+  --color-secondary: #5f5e5b;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #e5e2dd;
+  --color-on-secondary-container: #656461;
+  
+  --color-tertiary: #735c00;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #d2ad35;
+  --color-on-tertiary-container: #534100;
+  
+  --color-background: #fff8f6;
+  --color-on-background: #1e1b19;
+  
+  --color-surface: #fff8f6;
+  --color-on-surface: #1e1b19;
+  --color-surface-variant: #e9e1de;
+  --color-on-surface-variant: #504444;
+  
+  --color-outline: #827473;
+  --color-outline-variant: #d4c2c2;
+  
+  --color-surface-dim: #e1d8d5;
+  --color-surface-bright: #fff8f6;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #fbf2ef;
+  --color-surface-container: #f5ece9;
+  --color-surface-container-high: #efe6e3;
+  --color-surface-container-highest: #e9e1de;
+
+  --font-display: "Playfair Display", serif;
+  --font-title: "Noto Serif TC", serif;
+  --font-body: "Noto Serif TC", serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+
+  --radius-xl: 1.5rem;
+  --radius-lg: 1rem;
+  --radius-md: 0.75rem;
+  --radius-sm: 0.25rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-body antialiased;
+    min-height: 100dvh;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap');
